@@ -177,7 +177,7 @@ a {
 /* Vintage Royal Paithani Hero */
 .hero-section {
   position: relative;
-  background: url("images/hero-paithani.jpg") center/cover no-repeat,
+  background: url("hero-paithani.jpg") center/cover no-repeat,
     repeating-linear-gradient(
       45deg,
       #3a0d3d 0px,
