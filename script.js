@@ -245,7 +245,7 @@ const PRODUCTS = [
     trending: 81,
     purchased: 89,
     bestseller: false,
-    image: 'kurta-4.jpg"
+    image: "kurta-4.jpg"
   },
   {
     id: "kr-3",
@@ -407,7 +407,7 @@ const PRODUCTS = [
   }
 ];
 
-let likedIds = new Set();
+const likedIds = new Set();
 
 const sectionsContainer = document.getElementById("sectionsContainer");
 const searchInput = document.getElementById("searchInput");
@@ -428,10 +428,10 @@ function buildWhatsAppUrl(message) {
 }
 
 function getSortedAndFiltered() {
-  const query = searchInput.value.trim().toLowerCase();
-  const cat = categoryFilter.value;
-  const col = colorFilter.value;
-  const sort = sortSelect.value;
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+  const cat = categoryFilter ? categoryFilter.value : "all";
+  const col = colorFilter ? colorFilter.value : "all";
+  const sort = sortSelect ? sortSelect.value : "trending-desc";
 
   const filtered = PRODUCTS.filter((item) => {
     const matchesCat = cat === "all" || item.category === cat;
@@ -456,11 +456,15 @@ function getSortedAndFiltered() {
 }
 
 function renderCatalog() {
+  if (!sectionsContainer) return;
+
   const items = getSortedAndFiltered();
-  resultsCount.textContent = `Showing ${items.length} of ${PRODUCTS.length} items (Store Pickup Only)`;
+  if (resultsCount) {
+    resultsCount.textContent = `Showing ${items.length} of ${PRODUCTS.length} items (Store Pickup Only)`;
+  }
   sectionsContainer.innerHTML = "";
 
-  const activeCategory = categoryFilter.value;
+  const activeCategory = categoryFilter ? categoryFilter.value : "all";
   const visibleSections =
     activeCategory === "all"
       ? SECTIONS
@@ -531,9 +535,10 @@ function renderCatalog() {
     sectionsContainer.innerHTML = `<p style="padding:24px 0;">No matching items found. Click Reset to view all items.</p>`;
   }
 
-  document.querySelectorAll(".like-btn").forEach((btn) => {
+  sectionsContainer.querySelectorAll(".like-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const id = btn.getAttribute("data-id");
+      if (!id) return;
       if (likedIds.has(id)) {
         likedIds.delete(id);
       } else {
@@ -547,8 +552,9 @@ function renderCatalog() {
 
 function renderWishlist() {
   const likedProducts = PRODUCTS.filter((p) => likedIds.has(p.id));
-  wishlistCount.textContent = likedProducts.length;
-  wishlistDrawerCount.textContent = likedProducts.length;
+  if (wishlistCount) wishlistCount.textContent = String(likedProducts.length);
+  if (wishlistDrawerCount) wishlistDrawerCount.textContent = String(likedProducts.length);
+  if (!wishlistItemsList) return;
 
   if (likedProducts.length === 0) {
     wishlistItemsList.innerHTML = `<p class="empty-wishlist">No items liked yet. Tap the heart icon on any item above.</p>`;
@@ -560,47 +566,61 @@ function renderWishlist() {
     .join("");
 }
 
-whatsappLikedBtn.addEventListener("click", () => {
-  const likedProducts = PRODUCTS.filter((p) => likedIds.has(p.id));
-  if (likedProducts.length === 0) {
-    window.open(
-      buildWhatsAppUrl(
-        `Namaste ${STORE_NAME}, I would like to inquire about items for store pickup at ${PICKUP_LOCATION}.`
-      ),
-      "_blank",
-      "noopener,noreferrer"
-    );
-    return;
-  }
+if (whatsappLikedBtn) {
+  whatsappLikedBtn.addEventListener("click", () => {
+    const likedProducts = PRODUCTS.filter((p) => likedIds.has(p.id));
+    if (likedProducts.length === 0) {
+      window.open(
+        buildWhatsAppUrl(
+          `Namaste ${STORE_NAME}, I would like to inquire about items for store pickup at ${PICKUP_LOCATION}.`
+        ),
+        "_blank",
+        "noopener,noreferrer"
+      );
+      return;
+    }
 
-  const listText = likedProducts.map((p) => `- ${p.name} (₹${p.price})`).join("\n");
-  const msg = `Namaste ${STORE_NAME}, I liked these items for store pickup at ${PICKUP_LOCATION}:\n${listText}`;
-  window.open(buildWhatsAppUrl(msg), "_blank", "noopener,noreferrer");
-});
+    const listText = likedProducts.map((p) => `- ${p.name} (₹${p.price})`).join("\n");
+    const msg = `Namaste ${STORE_NAME}, I liked these items for store pickup at ${PICKUP_LOCATION}:\n${listText}`;
+    window.open(buildWhatsAppUrl(msg), "_blank", "noopener,noreferrer");
+  });
+}
 
-pickupForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const name = document.getElementById("customerName").value.trim();
-  const phone = document.getElementById("customerPhone").value.trim();
-  const interest = document.getElementById("itemInterest").value.trim();
+if (pickupForm) {
+  pickupForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const nameEl = document.getElementById("customerName");
+    const phoneEl = document.getElementById("customerPhone");
+    const interestEl = document.getElementById("itemInterest");
 
-  const msg = `Namaste ${STORE_NAME},\nName: ${name}\nPhone: ${phone}\nPickup Request: ${interest}\nPickup Location: ${PICKUP_LOCATION} (No online delivery).`;
-  formFeedback.textContent = "Opening WhatsApp with your pickup request...";
-  window.open(buildWhatsAppUrl(msg), "_blank", "noopener,noreferrer");
-});
+    const name = nameEl ? nameEl.value.trim() : "";
+    const phone = phoneEl ? phoneEl.value.trim() : "";
+    const interest = interestEl ? interestEl.value.trim() : "";
+
+    const msg = `Namaste ${STORE_NAME},\nName: ${name}\nPhone: ${phone}\nPickup Request: ${interest}\nPickup Location: ${PICKUP_LOCATION} (No online delivery).`;
+    if (formFeedback) {
+      formFeedback.textContent = "Opening WhatsApp with your pickup request...";
+    }
+    window.open(buildWhatsAppUrl(msg), "_blank", "noopener,noreferrer");
+  });
+}
 
 [searchInput, categoryFilter, colorFilter, sortSelect].forEach((el) => {
+  if (!el) return;
   el.addEventListener("input", renderCatalog);
   el.addEventListener("change", renderCatalog);
 });
 
-resetFiltersBtn.addEventListener("click", () => {
-  searchInput.value = "";
-  categoryFilter.value = "all";
-  colorFilter.value = "all";
-  sortSelect.value = "trending-desc";
-  renderCatalog();
-});
+if (resetFiltersBtn) {
+  resetFiltersBtn.addEventListener("click", () => {
+    if (searchInput) searchInput.value = "";
+    if (categoryFilter) categoryFilter.value = "all";
+    if (colorFilter) colorFilter.value = "all";
+    if (sortSelect) sortSelect.value = "trending-desc";
+    renderCatalog();
+  });
+}
 
 renderCatalog();
 renderWishlist();
+
