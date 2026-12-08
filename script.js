@@ -52,7 +52,7 @@ const PRODUCTS = [
     trending: 98,
     purchased: 145,
     bestseller: true,
-    image: "images/saree-1.jpg"
+    image: "saree-1.jpg"
   },
   {
     id: "sr-2",
@@ -63,7 +63,7 @@ const PRODUCTS = [
     trending: 95,
     purchased: 132,
     bestseller: true,
-    image: "images/saree-2.jpg"
+    image: "saree-2.jpg"
   },
   {
     id: "sr-3",
@@ -74,7 +74,7 @@ const PRODUCTS = [
     trending: 92,
     purchased: 120,
     bestseller: true,
-    image: "images/saree-3.jpg"
+    image: "saree-3.jpg"
   },
   {
     id: "sr-4",
@@ -85,7 +85,7 @@ const PRODUCTS = [
     trending: 90,
     purchased: 112,
     bestseller: true,
-    image: "images/saree-4.jpg"
+    image: "saree-4.jpg"
   },
   {
     id: "sr-5",
@@ -96,7 +96,7 @@ const PRODUCTS = [
     trending: 94,
     purchased: 128,
     bestseller: true,
-    image: "images/saree-5.jpg"
+    image: "saree-5.jpg"
   },
 
   // 2. Paithanis & Nauvaris (6 items, ₹2,000 - ₹5,000 range)
@@ -109,7 +109,7 @@ const PRODUCTS = [
     trending: 99,
     purchased: 88,
     bestseller: true,
-    image: "images/paithani-1.jpg"
+    image: "paithani-1.jpg"
   },
   {
     id: "pt-2",
@@ -120,7 +120,7 @@ const PRODUCTS = [
     trending: 93,
     purchased: 74,
     bestseller: false,
-    image: "images/paithani-2.jpg"
+    image: "paithani-2.jpg"
   },
   {
     id: "pt-3",
@@ -131,7 +131,7 @@ const PRODUCTS = [
     trending: 91,
     purchased: 66,
     bestseller: false,
-    image: "images/paithani-3.jpg"
+    image: "paithani-3.jpg"
   },
   {
     id: "pt-4",
@@ -142,7 +142,7 @@ const PRODUCTS = [
     trending: 89,
     purchased: 52,
     bestseller: false,
-    image: "images/paithani-4.jpg"
+    image: "paithani-4.jpg"
   },
   {
     id: "pt-5",
@@ -153,7 +153,7 @@ const PRODUCTS = [
     trending: 87,
     purchased: 44,
     bestseller: false,
-    image: "images/paithani-5.jpg"
+    image: "paithani-5.jpg"
   },
   {
     id: "pt-6",
@@ -164,7 +164,7 @@ const PRODUCTS = [
     trending: 96,
     purchased: 79,
     bestseller: false,
-    image: "images/nauvari-1.jpg"
+    image: "nauvari-1.jpg"
   },
 
   // 3. Jeans & Trousers (5 items)
@@ -177,7 +177,7 @@ const PRODUCTS = [
     trending: 82,
     purchased: 95,
     bestseller: false,
-    image: "images/trouser-1.jpg"
+    image: "trouser-1.jpg"
   },
   {
     id: "jt-2",
@@ -188,7 +188,7 @@ const PRODUCTS = [
     trending: 88,
     purchased: 108,
     bestseller: false,
-    image: "images/jeans-1.jpg"
+    image: "jeans-1.jpg"
   },
   {
     id: "jt-3",
@@ -199,7 +199,7 @@ const PRODUCTS = [
     trending: 79,
     purchased: 71,
     bestseller: false,
-    image: "images/trouser-2.jpg"
+    image: "trouser-2.jpg"
   },
   {
     id: "jt-4",
@@ -210,7 +210,7 @@ const PRODUCTS = [
     trending: 85,
     purchased: 83,
     bestseller: false,
-    image: "images/jeans-2.jpg"
+    image: "jeans-2.jpg"
   },
   {
     id: "jt-5",
@@ -221,7 +221,7 @@ const PRODUCTS = [
     trending: 84,
     purchased: 77,
     bestseller: false,
-    image: "images/jeans-3.jpg"
+    image: "jeans-3.jpg"
   },
 
   // 4. Kurtas (5 items)
@@ -234,7 +234,7 @@ const PRODUCTS = [
     trending: 86,
     purchased: 104,
     bestseller: false,
-    image: "images/kurta-1.jpg"
+    image: "kurta-1.jpg"
   },
   {
     id: "kr-2",
@@ -245,7 +245,7 @@ const PRODUCTS = [
     trending: 81,
     purchased: 89,
     bestseller: false,
-    image: "images/kurta-4.jpg"
+    image: 'kurta-4.jpg"
   },
   {
     id: "kr-3",
@@ -256,7 +256,7 @@ const PRODUCTS = [
     trending: 89,
     purchased: 96,
     bestseller: false,
-    image: "images/kurta-2.jpg"
+    image: "kurta-2.jpg"
   },
   {
     id: "kr-4",
@@ -267,7 +267,7 @@ const PRODUCTS = [
     trending: 87,
     purchased: 68,
     bestseller: false,
-    image: "images/kurta-3.jpg"
+    image: "kurta-3.jpg"
   },
   {
     id: "kr-5",
@@ -278,7 +278,7 @@ const PRODUCTS = [
     trending: 83,
     purchased: 59,
     bestseller: false,
-    image: "images/kurta-5.jpg"
+    image: "kurta-5.jpg"
   },
 
   // 5. Tops & Hoodies (5 items)
@@ -291,7 +291,7 @@ const PRODUCTS = [
     trending: 85,
     purchased: 110,
     bestseller: false,
-    image: "images/top-1.jpg"
+    image: "top-1.jpg"
   },
   {
     id: "th-2",
@@ -302,7 +302,7 @@ const PRODUCTS = [
     trending: 80,
     purchased: 82,
     bestseller: false,
-    image: "images/top-2.jpg"
+    image: "top-2.jpg"
   },
   {
     id: "th-3",
@@ -313,7 +313,7 @@ const PRODUCTS = [
     trending: 77,
     purchased: 64,
     bestseller: false,
-    image: "images/top-3.jpg"
+    image: "top-3.jpg"
   },
   {
     id: "th-4",
@@ -324,7 +324,7 @@ const PRODUCTS = [
     trending: 91,
     purchased: 92,
     bestseller: false,
-    image: "images/hoodie-2.jpg"
+    image: "hoodie-2.jpg"
   },
   {
     id: "th-5",
@@ -335,7 +335,7 @@ const PRODUCTS = [
     trending: 88,
     purchased: 75,
     bestseller: false,
-    image: "images/hoodie-1.jpg"
+    image: "hoodie-1.jpg"
   },
 
   // 6. Essentials & Extras (6 items)
@@ -348,7 +348,7 @@ const PRODUCTS = [
     trending: 76,
     purchased: 140,
     bestseller: false,
-    image: "images/extra-socks.jpg"
+    image: "extra-socks.jpg"
   },
   {
     id: "ex-2",
@@ -359,7 +359,7 @@ const PRODUCTS = [
     trending: 74,
     purchased: 155,
     bestseller: false,
-    image: "images/extra-hankies.jpg"
+    image: "extra-hankies.jpg"
   },
   {
     id: "ex-3",
@@ -370,7 +370,7 @@ const PRODUCTS = [
     trending: 78,
     purchased: 86,
     bestseller: false,
-    image: "images/extra-scarf.jpg"
+    image: "extra-scarf.jpg"
   },
   {
     id: "ex-4",
@@ -381,7 +381,7 @@ const PRODUCTS = [
     trending: 82,
     purchased: 118,
     bestseller: false,
-    image: "images/extra-petticoat.jpg"
+    image: "extra-petticoat.jpg"
   },
   {
     id: "ex-5",
@@ -392,7 +392,7 @@ const PRODUCTS = [
     trending: 84,
     purchased: 124,
     bestseller: false,
-    image: "images/extra-blouse.jpg"
+    image: "extra-blouse.jpg"
   },
   {
     id: "ex-6",
@@ -403,7 +403,7 @@ const PRODUCTS = [
     trending: 80,
     purchased: 91,
     bestseller: false,
-    image: "images/extra-dupatta.jpg"
+    image: "extra-dupatta.jpg"
   }
 ];
 
