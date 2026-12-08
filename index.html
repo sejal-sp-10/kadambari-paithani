@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kadambari Paithani and Textiles | Wadali Bhoi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Top Brand Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="zari-weave-tag">Paithani Heritage</span>
+        <span class="brand-title">Kadambari Paithanis</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#collections">Collections</a>
+        <a href="#about-store">About</a>
+        <a href="#visit-store">Visit Store</a>
+        <a href="#wishlist-drawer" id="wishlistNavBtn" class="wishlist-pill">
+          Saved (<span id="wishlistCount">0</span>)
+        </a>
+      </nav>
+
+      <a
+        href="https://wa.me/919689547455?text=Namaste%20Kadambari%20Paithani%20and%20Textiles%2C%20I%20would%20like%20to%20check%20store%20availability%20for%20in-store%20pickup."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-wa-sm"
+      >
+        WhatsApp Direct
+      </a>
+    </div>
+  </header>
+
+  <!-- Royal Paithani Hero Banner -->
+  <section id="top" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-kicker">Bestseller: Authentic Sarees &amp; Handloom Paithanis</p>
+      <h1 class="hero-heading">Kadambari Collections</h1>
+      <p class="hero-subtext">
+        Kadambari Paithani and Textiles — Finest traditional sarees, rich Paithanis &amp; Nauvaris,
+        plus everyday family wear at Wadali Bhoi.
+      </p>
+
+      <div class="hero-meta-grid">
+        <div class="meta-box">
+          <span class="meta-label">Established</span>
+          <strong id="estYearDisplay">Since [Insert Year]</strong>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label">Owner</span>
+          <strong>Prashant Jadhav</strong>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label">Timings</span>
+          <strong>10:00 AM – 9:00 PM</strong>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label">WhatsApp</span>
+          <strong>+91 96895 47455</strong>
+        </div>
+      </div>
+
+      <p class="hero-address">
+        <strong>Address:</strong> Kadambari Paithani's, Kedrai Road, Wadali Bhoi, Maharashtra
+      </p>
+
+      <p class="hero-why-us">
+        <strong>Why Kadambari Collection?</strong> Sarees are our signature bestseller and core strength.
+        Shoppers visit Kadambari Paithani and Textiles for trusted fabric quality, genuine weave appeal,
+        fair local store pricing, friendly personal guidance, and complete family clothing under one
+        roof—with <strong>in-store pickup only (no online delivery)</strong> so you can inspect the cloth
+        in person before taking it home.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#collections" class="btn btn-gold">See the Collection</a>
+        <a
+          href="https://wa.me/919689547455?text=Namaste%20Prashant%20Ji%2C%20I%20saw%20Kadambari%20Paithani%20online%20and%20want%20to%20inquire%20for%20store%20pickup."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-light"
+        >
+          Order / Inquire on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pickup Notice Strip -->
+  <div class="pickup-banner">
+    <div class="container pickup-inner">
+      <span>
+        <strong>Local Store Pickup Only:</strong> No online home delivery. Reserve or ask on WhatsApp
+        (<strong>+91 96895 47455</strong>) and pick up directly at <strong>Kedrai Road, Wadali Bhoi, Maharashtra</strong> (10 AM – 9 PM).
+      </span>
+    </div>
+  </div>
+
+  <!-- Search, Category Jump & Sort/Filter Controls -->
+  <section id="collections" class="controls-section">
+    <div class="container">
+      <div class="controls-header">
+        <div>
+          <span class="section-tag">Full Store Catalogue</span>
+          <h2>Browse Kadambari Collections</h2>
+        </div>
+        <p class="results-count" id="resultsCount">Showing all items</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only">Search clothing items</label>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search sarees, Paithani, jeans, kurtas, hoodies, blouses..."
+          />
+        </div>
+
+        <div class="filter-group">
+          <label for="categoryFilter">Section:</label>
+          <select id="categoryFilter">
+            <option value="all">All Sections</option>
+            <option value="sarees">Sarees (₹799 – ₹999)</option>
+            <option value="paithanis">Paithanis &amp; Nauvaris (₹2,000 – ₹5,000)</option>
+            <option value="jeans-trousers">Jeans &amp; Trousers</option>
+            <option value="kurtas">Kurtas</option>
+            <option value="tops-hoodies">Tops &amp; Hoodies</option>
+            <option value="essentials">Essentials &amp; Extras</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="colorFilter">Color:</label>
+          <select id="colorFilter">
+            <option value="all">All Colors</option>
+            <option value="Purple">Purple</option>
+            <option value="Red & Maroon">Red &amp; Maroon</option>
+            <option value="Gold & Yellow">Gold &amp; Yellow</option>
+            <option value="Green & Peacock">Green &amp; Peacock</option>
+            <option value="Blue & Indigo">Blue &amp; Indigo</option>
+            <option value="Cream & White">Cream &amp; White</option>
+            <option value="Black & Charcoal">Black &amp; Charcoal</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sortSelect">Sort By:</label>
+          <select id="sortSelect">
+            <option value="trending-desc">Most Trending to Least Trending</option>
+            <option value="purchased-desc">Most Purchased to Least Purchased</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+
+        <button type="button" id="resetFiltersBtn" class="btn btn-ghost">Reset</button>
+      </div>
+
+      <!-- Quick Section Jump Pills -->
+      <div class="quick-jumps" aria-label="Jump to Section">
+        <a href="#sec-sarees" class="jump-chip">Sarees (Bestseller)</a>
+        <a href="#sec-paithanis" class="jump-chip">Paithanis &amp; Nauvaris</a>
+        <a href="#sec-jeans-trousers" class="jump-chip">Jeans &amp; Trousers</a>
+        <a href="#sec-kurtas" class="jump-chip">Kurtas</a>
+        <a href="#sec-tops-hoodies" class="jump-chip">Tops &amp; Hoodies</a>
+        <a href="#sec-essentials" class="jump-chip">Essentials &amp; Extras</a>
+      </div>
+
+      <!-- Dynamic Sections Container -->
+      <div id="sectionsContainer"></div>
+    </div>
+  </section>
+
+  <!-- Saved / Liked Items Panel -->
+  <section id="wishlist-drawer" class="wishlist-section">
+    <div class="container">
+      <div class="wishlist-box">
+        <div class="wishlist-header">
+          <div>
+            <h3>Liked / Shortlisted Items (<span id="wishlistDrawerCount">0</span>)</h3>
+            <p>Tap the heart on any product card to save it for store pickup inquiry.</p>
+          </div>
+          <button type="button" id="whatsappLikedBtn" class="btn btn-wa-sm">
+            Send Liked List on WhatsApp
+          </button>
+        </div>
+        <div id="wishlistItemsList" class="wishlist-chips">
+          <p class="empty-wishlist">No items liked yet. Tap the heart icon on any item above.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Store Section -->
+  <section id="about-store" class="about-section">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="images/about-store.jpg" alt="Kadambari Paithani and Textiles collection display" />
+      </div>
+      <div class="about-copy">
+        <span class="section-tag">About the Business</span>
+        <h2>Kadambari Paithani and Textiles</h2>
+        <p>
+          Led by <strong>Prashant Jadhav</strong> at <strong>Kedrai Road, Wadali Bhoi, Maharashtra</strong>,
+          Kadambari Paithani and Textiles serves local families with sarees as our flagship bestseller
+          alongside traditional Paithanis and Nauvaris, jeans and trousers, kurtas, tops and hoodies,
+          and daily wear essentials.
+        </p>
+        <ul class="about-points">
+          <li><strong>Signature Strength:</strong> Sarees &amp; festive Paithani/Nauvari drapes.</li>
+          <li><strong>Everyday Wardrobe:</strong> Jeans, trousers, kurtas, tops, hoodies, blouses, petticoats, scarves, hankies &amp; socks.</li>
+          <li><strong>Direct Local Pickup:</strong> No online shipping—visit the shop to feel the fabric and collect your order directly.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit & Contact Section -->
+  <section id="visit-store" class="contact-section">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <span class="section-tag">Store Location &amp; Hours</span>
+        <h2>Visit Kadambari Paithani's</h2>
+        <p><strong>Shop Name:</strong> Kadambari Paithani and Textiles</p>
+        <p><strong>Owner:</strong> Prashant Jadhav</p>
+        <p><strong>Address:</strong> Kadambari Paithani's, Kedrai Road, Wadali Bhoi, Maharashtra</p>
+        <p><strong>Timings:</strong> 10:00 AM – 9:00 PM</p>
+        <p><strong>Phone / WhatsApp:</strong> +91 96895 47455</p>
+        <p class="pickup-note">
+          <strong>Pickup Policy:</strong> Available only by visiting the store in Wadali Bhoi. No online delivery.
+        </p>
+        <a
+          href="https://wa.me/919689547455?text=Namaste%2C%20I%20want%20directions%20and%20pickup%20details%20for%20Kadambari%20Paithani%20and%20Textiles%2C%20Kedrai%20Road%2C%20Wadali%20Bhoi."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold"
+        >
+          Chat on WhatsApp Now
+        </a>
+      </div>
+
+      <form id="pickupInquiryForm" class="inquiry-form">
+        <h3>Quick Pickup Inquiry</h3>
+        <p>Send a pickup request directly to WhatsApp for +91 96895 47455.</p>
+
+        <label for="customerName">Your Name</label>
+        <input type="text" id="customerName" required placeholder="Enter your name" />
+
+        <label for="customerPhone">Your Phone Number</label>
+        <input type="tel" id="customerPhone" required placeholder="10-digit mobile number" />
+
+        <label for="itemInterest">What do you want to pick up?</label>
+        <textarea
+          id="itemInterest"
+          rows="3"
+          required
+          placeholder="Example: Saree around ₹899, Paithani, or Kurtas — visiting today for store pickup"
+        ></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Pickup Request on WhatsApp</button>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Kadambari Paithanis</strong> — Kedrai Road, Wadali Bhoi, Maharashtra | 10:00 AM – 9:00 PM</p>
+      <p>Store Pickup Only · No Online Delivery · WhatsApp: +91 96895 47455</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
